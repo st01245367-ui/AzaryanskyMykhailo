@@ -9,8 +9,8 @@
 **Тема / автор:** Метод інтерпретації результатів моделей машинного навчання на основі пояснюваного штучного інтелекту / Азарянський Михайло Вікторович.
 
 **Посилання на Research Proposal та Experimental Protocol:**
-- `https://github.com/st01245367-ui/AzaryanskyMykhailo/blob/7dca28dea8d8c92c76cc45ee3bb95732e9043c7c/01-research-practice/sprint-02/Research_Proposal_v1.md`
-- `https://github.com/st01245367-ui/AzaryanskyMykhailo/blob/766869efce1a264694e1f406248807d9968f4b59/01-research-practice/sprint-03/Experimental_Protocol_v1_Template.md`
+- https://github.com/st01245367-ui/AzaryanskyMykhailo/blob/7dca28dea8d8c92c76cc45ee3bb95732e9043c7c/01-research-practice/sprint-02/Research_Proposal_v1.md
+- https://github.com/st01245367-ui/AzaryanskyMykhailo/blob/766869efce1a264694e1f406248807d9968f4b59/01-research-practice/sprint-03/Experimental_Protocol_v1_Template.md
 
 **H1 та Research Questions:**
 
