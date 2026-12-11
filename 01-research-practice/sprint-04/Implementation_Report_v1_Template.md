@@ -163,7 +163,7 @@ research/
 └── README.md
 ```
 
-GitHub-посилання: [додати посилання на власний fork після його створення або оновлення].
+GitHub-посилання: https://github.com/st01245367-ui/AzaryanskyMykhailo.git.
 
 **Версії Python, бібліотек та середовища:**
 
