@@ -10,7 +10,7 @@
 
 **Посилання на Research Proposal та Experimental Protocol:**
 - `proposal/Research_Proposal_v1.md](https://github.com/st01245367-ui/AzaryanskyMykhailo/blob/3dab9500180b6e718dc2125771edc1a146b93adf/01-research-practice/sprint-02/Research_Proposal_v1.md)`
-- `protocol/Experimental_Protocol_v1.md](https://github.com/st01245367-ui/AzaryanskyMykhailo/blob/3dab9500180b6e718dc2125771edc1a146b93adf/01-research-practice/sprint-03/Experimental_Protocol_v1_Template.md)`
+- `https://github.com/st01245367-ui/AzaryanskyMykhailo/blob/766869efce1a264694e1f406248807d9968f4b59/01-research-practice/sprint-03/Experimental_Protocol_v1_Template.md`
 
 **H1 та Research Questions:**
 
