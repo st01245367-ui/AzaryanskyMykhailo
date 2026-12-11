@@ -5,7 +5,7 @@
 ## Metadata
 
 - **Research topic:** Метод інтерпретації результатів моделей машинного навчання на основі пояснюваного штучного інтелекту (XAI).
-- **Student:** Азарянський М.В., ШІм-21]
+- **Student:** Азарянський М.В., ШІм-21
 - **Scientific supervisor:** Коваленко Ю.Б.
 - **Date / Version:** 11.12.2026 / v1.0
 - **Related artifact:** https://github.com/st01245367-ui/AzaryanskyMykhailo/blob/f89585a975367a306ff145dcfa605361f1402c19/01-research-practice/sprint-01/Research_Problem_Statement_Template.md
